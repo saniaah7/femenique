@@ -1,0 +1,6 @@
+{
+  "name": "Femenique",
+  "description": "Coquette luxury fine jewelry boutique featuring an editorial storefront, collection catalog, product detail view, shopping bag and wishlist, and store admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
